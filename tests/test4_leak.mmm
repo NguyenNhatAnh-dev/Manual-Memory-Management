@@ -1,0 +1,5 @@
+ptr a;
+ptr b;
+alloc(a);
+alloc(b);
+free(a);

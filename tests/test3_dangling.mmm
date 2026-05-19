@@ -1,0 +1,4 @@
+ptr q;
+alloc(q);
+free(q);
+deref(q);

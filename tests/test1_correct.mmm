@@ -1,0 +1,6 @@
+ptr p;
+alloc(p);
+deref(p);
+free(p);
+int x;
+x = 42;
